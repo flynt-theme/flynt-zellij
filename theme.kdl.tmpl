@@ -1,0 +1,134 @@
+---
+output: flynt-{{ .variant }}.kdl
+---
+{{- $ribbon_emph := "900" }}{{- if eq .variant "light" }}{{- $ribbon_emph = "100" }}{{- end -}}
+// {{ .label }} for Zellij
+
+themes {
+    flynt-{{ .variant }} {
+        text_unselected {
+            base "{{ .tx2 }}"
+            background "{{ .bg }}"
+            emphasis_0 "{{ .clay }}"
+            emphasis_1 "{{ .teal }}"
+            emphasis_2 "{{ .moss }}"
+            emphasis_3 "{{ .plum }}"
+        }
+        text_selected {
+            base "{{ .tx }}"
+            background "{{ .bg4 }}"
+            emphasis_0 "{{ .clay }}"
+            emphasis_1 "{{ .teal }}"
+            emphasis_2 "{{ .moss }}"
+            emphasis_3 "{{ .plum }}"
+        }
+        ribbon_selected {
+            base "{{ .bg }}"
+            background "{{ .amber }}"
+            emphasis_0 "{{ index (index .shades "ember") $ribbon_emph }}"
+            emphasis_1 "{{ index (index .shades "teal") $ribbon_emph }}"
+            emphasis_2 "{{ index (index .shades "moss") $ribbon_emph }}"
+            emphasis_3 "{{ index (index .shades "plum") $ribbon_emph }}"
+        }
+        ribbon_unselected {
+            base "{{ .tx3 }}"
+            background "{{ .bg2 }}"
+            emphasis_0 "{{ .clay }}"
+            emphasis_1 "{{ .tx2 }}"
+            emphasis_2 "{{ .delft }}"
+            emphasis_3 "{{ .plum }}"
+        }
+        table_title {
+            base "{{ .amber }}"
+            background "{{ .bg }}"
+            emphasis_0 "{{ .clay }}"
+            emphasis_1 "{{ .teal }}"
+            emphasis_2 "{{ .moss }}"
+            emphasis_3 "{{ .plum }}"
+        }
+        table_cell_selected {
+            base "{{ .tx }}"
+            background "{{ .bg4 }}"
+            emphasis_0 "{{ .clay }}"
+            emphasis_1 "{{ .teal }}"
+            emphasis_2 "{{ .moss }}"
+            emphasis_3 "{{ .plum }}"
+        }
+        table_cell_unselected {
+            base "{{ .tx2 }}"
+            background "{{ .bg2 }}"
+            emphasis_0 "{{ .clay }}"
+            emphasis_1 "{{ .teal }}"
+            emphasis_2 "{{ .moss }}"
+            emphasis_3 "{{ .plum }}"
+        }
+        list_selected {
+            base "{{ .tx }}"
+            background "{{ .bg4 }}"
+            emphasis_0 "{{ .clay }}"
+            emphasis_1 "{{ .teal }}"
+            emphasis_2 "{{ .moss }}"
+            emphasis_3 "{{ .plum }}"
+        }
+        list_unselected {
+            base "{{ .tx2 }}"
+            background "{{ .bg2 }}"
+            emphasis_0 "{{ .clay }}"
+            emphasis_1 "{{ .teal }}"
+            emphasis_2 "{{ .moss }}"
+            emphasis_3 "{{ .plum }}"
+        }
+        frame_selected {
+            base "{{ .amber }}"
+            background "{{ .bg }}"
+            emphasis_0 "{{ .clay }}"
+            emphasis_1 "{{ .teal }}"
+            emphasis_2 "{{ .plum }}"
+            emphasis_3 "{{ .bg }}"
+        }
+        frame_highlight {
+            base "{{ .clay }}"
+            background "{{ .bg }}"
+            emphasis_0 "{{ .amber }}"
+            emphasis_1 "{{ .clay }}"
+            emphasis_2 "{{ .amber }}"
+            emphasis_3 "{{ .amber }}"
+        }
+        frame_unselected {
+            base "{{ .bg3 }}"
+            background "{{ .bg }}"
+            emphasis_0 "{{ .tx4 }}"
+            emphasis_1 "{{ .tx4 }}"
+            emphasis_2 "{{ .tx4 }}"
+            emphasis_3 "{{ .tx4 }}"
+        }
+        exit_code_success {
+            base "{{ .moss }}"
+            background "{{ .bg }}"
+            emphasis_0 "{{ .teal }}"
+            emphasis_1 "{{ .bg2 }}"
+            emphasis_2 "{{ .moss }}"
+            emphasis_3 "{{ .delft }}"
+        }
+        exit_code_error {
+            base "{{ .ember }}"
+            background "{{ .bg }}"
+            emphasis_0 "{{ .amber }}"
+            emphasis_1 "{{ .bg }}"
+            emphasis_2 "{{ .bg }}"
+            emphasis_3 "{{ .bg }}"
+        }
+        multiplayer_user_colors {
+            player_1 "{{ .amber }}"
+            player_2 "{{ .delft }}"
+            player_3 "{{ .moss }}"
+            player_4 "{{ .clay }}"
+            player_5 "{{ .plum }}"
+            player_6 "{{ .teal }}"
+            player_7 "{{ .ember }}"
+            player_8 "{{ .iris }}"
+            player_9 "{{ .fern }}"
+            player_10 "{{ .rose }}"
+        }
+    }
+}

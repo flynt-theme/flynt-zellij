@@ -1,0 +1,130 @@
+// Flynt Dark for Zellij
+
+themes {
+    flynt-dark {
+        text_unselected {
+            base "#D8CEBC"
+            background "#100E0C"
+            emphasis_0 "#D57F4D"
+            emphasis_1 "#50A69D"
+            emphasis_2 "#9EA651"
+            emphasis_3 "#B874AB"
+        }
+        text_selected {
+            base "#F5EDD8"
+            background "#322F2B"
+            emphasis_0 "#D57F4D"
+            emphasis_1 "#50A69D"
+            emphasis_2 "#9EA651"
+            emphasis_3 "#B874AB"
+        }
+        ribbon_selected {
+            base "#100E0C"
+            background "#D59C3A"
+            emphasis_0 "#440401"
+            emphasis_1 "#002824"
+            emphasis_2 "#222501"
+            emphasis_3 "#33122E"
+        }
+        ribbon_unselected {
+            base "#A89A88"
+            background "#1C1916"
+            emphasis_0 "#D57F4D"
+            emphasis_1 "#D8CEBC"
+            emphasis_2 "#5B9AC2"
+            emphasis_3 "#B874AB"
+        }
+        table_title {
+            base "#D59C3A"
+            background "#100E0C"
+            emphasis_0 "#D57F4D"
+            emphasis_1 "#50A69D"
+            emphasis_2 "#9EA651"
+            emphasis_3 "#B874AB"
+        }
+        table_cell_selected {
+            base "#F5EDD8"
+            background "#322F2B"
+            emphasis_0 "#D57F4D"
+            emphasis_1 "#50A69D"
+            emphasis_2 "#9EA651"
+            emphasis_3 "#B874AB"
+        }
+        table_cell_unselected {
+            base "#D8CEBC"
+            background "#1C1916"
+            emphasis_0 "#D57F4D"
+            emphasis_1 "#50A69D"
+            emphasis_2 "#9EA651"
+            emphasis_3 "#B874AB"
+        }
+        list_selected {
+            base "#F5EDD8"
+            background "#322F2B"
+            emphasis_0 "#D57F4D"
+            emphasis_1 "#50A69D"
+            emphasis_2 "#9EA651"
+            emphasis_3 "#B874AB"
+        }
+        list_unselected {
+            base "#D8CEBC"
+            background "#1C1916"
+            emphasis_0 "#D57F4D"
+            emphasis_1 "#50A69D"
+            emphasis_2 "#9EA651"
+            emphasis_3 "#B874AB"
+        }
+        frame_selected {
+            base "#D59C3A"
+            background "#100E0C"
+            emphasis_0 "#D57F4D"
+            emphasis_1 "#50A69D"
+            emphasis_2 "#B874AB"
+            emphasis_3 "#100E0C"
+        }
+        frame_highlight {
+            base "#D57F4D"
+            background "#100E0C"
+            emphasis_0 "#D59C3A"
+            emphasis_1 "#D57F4D"
+            emphasis_2 "#D59C3A"
+            emphasis_3 "#D59C3A"
+        }
+        frame_unselected {
+            base "#26231F"
+            background "#100E0C"
+            emphasis_0 "#887768"
+            emphasis_1 "#887768"
+            emphasis_2 "#887768"
+            emphasis_3 "#887768"
+        }
+        exit_code_success {
+            base "#9EA651"
+            background "#100E0C"
+            emphasis_0 "#50A69D"
+            emphasis_1 "#1C1916"
+            emphasis_2 "#9EA651"
+            emphasis_3 "#5B9AC2"
+        }
+        exit_code_error {
+            base "#DB5A49"
+            background "#100E0C"
+            emphasis_0 "#D59C3A"
+            emphasis_1 "#100E0C"
+            emphasis_2 "#100E0C"
+            emphasis_3 "#100E0C"
+        }
+        multiplayer_user_colors {
+            player_1 "#D59C3A"
+            player_2 "#5B9AC2"
+            player_3 "#9EA651"
+            player_4 "#D57F4D"
+            player_5 "#B874AB"
+            player_6 "#50A69D"
+            player_7 "#DB5A49"
+            player_8 "#8D89CE"
+            player_9 "#66AA79"
+            player_10 "#CD6783"
+        }
+    }
+}
