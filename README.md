@@ -4,6 +4,8 @@ Warm tones. Zero visual noise. - [Flynt](https://flynt-theme.github.io/flynt) fo
 
 Requires Zellij 0.41 or later (component-based KDL theme format).
 
+
+![Flynt dark and light](assets/screenshot.png)
 ## Install
 
 ### 1. Copy theme files
