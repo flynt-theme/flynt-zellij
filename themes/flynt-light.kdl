@@ -20,7 +20,7 @@ themes {
         }
         ribbon_selected {
             base "#FAF6E9"
-            background "#8B5F05"
+            background "#8E6105"
             emphasis_0 "#FECEC6"
             emphasis_1 "#C6E6E1"
             emphasis_2 "#DFE4C3"
@@ -35,7 +35,7 @@ themes {
             emphasis_3 "#803F75"
         }
         table_title {
-            base "#8B5F05"
+            base "#8E6105"
             background "#FAF6E9"
             emphasis_0 "#9D4C14"
             emphasis_1 "#056C65"
@@ -75,7 +75,7 @@ themes {
             emphasis_3 "#803F75"
         }
         frame_selected {
-            base "#8B5F05"
+            base "#8E6105"
             background "#FAF6E9"
             emphasis_0 "#9D4C14"
             emphasis_1 "#056C65"
@@ -85,10 +85,10 @@ themes {
         frame_highlight {
             base "#9D4C14"
             background "#FAF6E9"
-            emphasis_0 "#8B5F05"
+            emphasis_0 "#8E6105"
             emphasis_1 "#9D4C14"
-            emphasis_2 "#8B5F05"
-            emphasis_3 "#8B5F05"
+            emphasis_2 "#8E6105"
+            emphasis_3 "#8E6105"
         }
         frame_unselected {
             base "#E2DCCB"
@@ -109,13 +109,13 @@ themes {
         exit_code_error {
             base "#A7281B"
             background "#FAF6E9"
-            emphasis_0 "#8B5F05"
+            emphasis_0 "#8E6105"
             emphasis_1 "#FAF6E9"
             emphasis_2 "#FAF6E9"
             emphasis_3 "#FAF6E9"
         }
         multiplayer_user_colors {
-            player_1 "#8B5F05"
+            player_1 "#8E6105"
             player_2 "#236489"
             player_3 "#636912"
             player_4 "#9D4C14"
